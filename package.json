@@ -1,0 +1,33 @@
+{
+  "name": "coba-bot-wa",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Node.js untuk manajemen To-Do List dan Reminder otomatis berbahasa Indonesia",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "todo",
+    "reminder"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "better-sqlite3": "^13.1.1",
+    "chrono-node": "^2.10.3",
+    "dayjs": "^1.11.23",
+    "node-cron": "^4.6.0",
+    "pino": "^10.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
